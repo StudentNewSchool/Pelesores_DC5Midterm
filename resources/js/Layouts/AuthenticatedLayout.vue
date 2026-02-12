@@ -12,11 +12,11 @@ const showingNavigationDropdown = ref(false);
 
 <template>
   <div class="min-h-screen bg-gray-100">
-    <!-- Navigation -->
+   
     <nav class="border-b border-gray-100 bg-white">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="flex h-16 justify-between">
-          <!-- Logo -->
+          
           <div class="flex">
             <div class="flex shrink-0 items-center">
               <Link :href="route('dashboard')">
@@ -24,7 +24,7 @@ const showingNavigationDropdown = ref(false);
               </Link>
             </div>
 
-            <!-- Navigation Links -->
+            
             <div class="hidden space-x-8 sm:-my-px sm:ml-10 sm:flex">
               <NavLink :href="route('dashboard')" :active="route().current('dashboard')">
                 Dashboard
@@ -35,7 +35,7 @@ const showingNavigationDropdown = ref(false);
             </div>
           </div>
 
-          <!-- User Dropdown -->
+          
           <div class="hidden sm:flex sm:items-center sm:ml-6">
             <Dropdown align="right" width="48">
               <template #trigger>
@@ -58,7 +58,7 @@ const showingNavigationDropdown = ref(false);
             </Dropdown>
           </div>
 
-          <!-- Hamburger -->
+          
           <div class="-mr-2 flex items-center sm:hidden">
             <button @click="showingNavigationDropdown = !showingNavigationDropdown" class="inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-gray-100 hover:text-gray-500">
               <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
@@ -70,7 +70,7 @@ const showingNavigationDropdown = ref(false);
         </div>
       </div>
 
-      <!-- Responsive Menu -->
+      
       <div :class="{ block: showingNavigationDropdown, hidden: !showingNavigationDropdown }" class="sm:hidden">
         <div class="space-y-1 pb-3 pt-2">
           <ResponsiveNavLink :href="route('dashboard')" :active="route().current('dashboard')">Dashboard</ResponsiveNavLink>
@@ -90,14 +90,14 @@ const showingNavigationDropdown = ref(false);
       </div>
     </nav>
 
-    <!-- Page Heading -->
+    
     <header v-if="$slots.header" class="bg-white shadow">
       <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
         <slot name="header" />
       </div>
     </header>
 
-    <!-- Page Content -->
+    
     <main>
       <slot />
     </main>

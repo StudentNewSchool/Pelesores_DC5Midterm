@@ -11,24 +11,24 @@ defineProps({
     <Head title="Welcome" />
 
     <div class="min-h-screen flex flex-col items-center justify-center bg-gray-100 px-4">
-        <!-- Logo -->
+      
         <img
             src="/images/logo.png"
             alt="App Logo"
             class="h-20 mb-6"
         />
 
-        <!-- Title -->
+        
         <h1 class="text-3xl font-bold text-gray-800 mb-4 text-center">
             Welcome to My Application
         </h1>
 
-        <!-- Subtitle -->
+        
         <p class="text-gray-600 mb-8 text-center max-w-md">
             This page is public and does not require login.
         </p>
 
-        <!-- Buttons -->
+        
         <div class="flex gap-4">
             <Link
                 v-if="canLogin && !$page.props.auth.user"

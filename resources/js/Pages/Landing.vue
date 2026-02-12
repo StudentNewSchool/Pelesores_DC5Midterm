@@ -5,8 +5,7 @@ import { Link } from '@inertiajs/vue3';
 <template>
   <div class="min-h-screen flex items-center justify-center bg-blue-50">
     <div class="bg-white p-10 rounded-lg shadow-md text-center max-w-md w-full">
-
-      <!-- Logo -->
+  
       <img
         src="/images/logo.png"
         alt="Clinic Logo"

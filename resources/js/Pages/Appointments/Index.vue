@@ -29,7 +29,7 @@ const submit = () => {
     <div class="py-6 max-w-7xl mx-auto sm:px-6 lg:px-8">
       <div class="bg-white p-6 rounded shadow">
 
-        <!-- Create Appointment -->
+      
         <h3 class="text-lg font-bold mb-4">Create Appointment</h3>
 
         <form @submit.prevent="submit" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
@@ -66,7 +66,7 @@ const submit = () => {
           </button>
         </form>
 
-        <!-- Display Appointments -->
+       
         <h3 class="text-lg font-bold mb-4">My Appointments</h3>
 
         <table class="w-full border-collapse border">
